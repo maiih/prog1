@@ -1,0 +1,15 @@
+/home/maiih/Documentos/Prog I/Exemplo01/Exemplo01/obj/Debug/net8.0/Exemplo01.GeneratedMSBuildEditorConfig.editorconfig
+/home/maiih/Documentos/Prog I/Exemplo01/Exemplo01/obj/Debug/net8.0/Exemplo01.AssemblyInfoInputs.cache
+/home/maiih/Documentos/Prog I/Exemplo01/Exemplo01/obj/Debug/net8.0/Exemplo01.AssemblyInfo.cs
+/home/maiih/Documentos/Prog I/Exemplo01/Exemplo01/obj/Debug/net8.0/Exemplo01.csproj.CoreCompileInputs.cache
+/home/maiih/Documentos/Prog I/Exemplo01/Exemplo01/obj/Debug/net8.0/Exemplo01.MvcApplicationPartsAssemblyInfo.cache
+/home/maiih/Documentos/Prog I/Exemplo01/Exemplo01/obj/Debug/net8.0/Exemplo01.RazorAssemblyInfo.cache
+/home/maiih/Documentos/Prog I/Exemplo01/Exemplo01/obj/Debug/net8.0/Exemplo01.RazorAssemblyInfo.cs
+C:\Users\450890\Downloads\Exemplo01\Exemplo01\Exemplo01\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\450890\Downloads\Exemplo01\Exemplo01\Exemplo01\obj\Debug\net8.0\Exemplo01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\450890\Downloads\Exemplo01\Exemplo01\Exemplo01\obj\Debug\net8.0\Exemplo01.AssemblyInfoInputs.cache
+C:\Users\450890\Downloads\Exemplo01\Exemplo01\Exemplo01\obj\Debug\net8.0\Exemplo01.AssemblyInfo.cs
+C:\Users\450890\Downloads\Exemplo01\Exemplo01\Exemplo01\obj\Debug\net8.0\Exemplo01.csproj.CoreCompileInputs.cache
+C:\Users\450890\Downloads\Exemplo01\Exemplo01\Exemplo01\obj\Debug\net8.0\Exemplo01.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\450890\Downloads\Exemplo01\Exemplo01\Exemplo01\obj\Debug\net8.0\Exemplo01.RazorAssemblyInfo.cache
+C:\Users\450890\Downloads\Exemplo01\Exemplo01\Exemplo01\obj\Debug\net8.0\Exemplo01.RazorAssemblyInfo.cs

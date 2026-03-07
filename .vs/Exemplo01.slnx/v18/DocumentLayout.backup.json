@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Exemplo01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A7B14C03-7D7C-9445-6C7B-CEC129617FD4}|Exemplo01\\Exemplo01.csproj|c:\\users\\siga sul\\desktop\\ci\u00EAncia da computa\u00E7\u00E3o 2026\\prog i\\exemplo01\\exemplo01\\views\\home\\dictionary.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7B14C03-7D7C-9445-6C7B-CEC129617FD4}|Exemplo01\\Exemplo01.csproj|solutionrelative:exemplo01\\views\\home\\dictionary.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7B14C03-7D7C-9445-6C7B-CEC129617FD4}|Exemplo01\\Exemplo01.csproj|c:\\users\\siga sul\\desktop\\ci\u00EAncia da computa\u00E7\u00E3o 2026\\prog i\\exemplo01\\exemplo01\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7B14C03-7D7C-9445-6C7B-CEC129617FD4}|Exemplo01\\Exemplo01.csproj|solutionrelative:exemplo01\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7B14C03-7D7C-9445-6C7B-CEC129617FD4}|Exemplo01\\Exemplo01.csproj|c:\\users\\siga sul\\desktop\\ci\u00EAncia da computa\u00E7\u00E3o 2026\\prog i\\exemplo01\\exemplo01\\views\\home\\numbers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7B14C03-7D7C-9445-6C7B-CEC129617FD4}|Exemplo01\\Exemplo01.csproj|solutionrelative:exemplo01\\views\\home\\numbers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7B14C03-7D7C-9445-6C7B-CEC129617FD4}|Exemplo01\\Exemplo01.csproj|c:\\users\\siga sul\\desktop\\ci\u00EAncia da computa\u00E7\u00E3o 2026\\prog i\\exemplo01\\exemplo01\\views\\home\\variables.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7B14C03-7D7C-9445-6C7B-CEC129617FD4}|Exemplo01\\Exemplo01.csproj|solutionrelative:exemplo01\\views\\home\\variables.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7B14C03-7D7C-9445-6C7B-CEC129617FD4}|Exemplo01\\Exemplo01.csproj|c:\\users\\siga sul\\desktop\\ci\u00EAncia da computa\u00E7\u00E3o 2026\\prog i\\exemplo01\\exemplo01\\views\\home\\isaias.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7B14C03-7D7C-9445-6C7B-CEC129617FD4}|Exemplo01\\Exemplo01.csproj|solutionrelative:exemplo01\\views\\home\\isaias.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dictionary.cshtml",
+              "DocumentMoniker": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Exemplo01\\Exemplo01\\Views\\Home\\Dictionary.cshtml",
+              "RelativeDocumentMoniker": "Exemplo01\\Views\\Home\\Dictionary.cshtml",
+              "ToolTip": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Exemplo01\\Exemplo01\\Views\\Home\\Dictionary.cshtml",
+              "RelativeToolTip": "Exemplo01\\Views\\Home\\Dictionary.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T00:38:32.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Numbers.cshtml",
+              "DocumentMoniker": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Exemplo01\\Exemplo01\\Views\\Home\\Numbers.cshtml",
+              "RelativeDocumentMoniker": "Exemplo01\\Views\\Home\\Numbers.cshtml",
+              "ToolTip": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Exemplo01\\Exemplo01\\Views\\Home\\Numbers.cshtml",
+              "RelativeToolTip": "Exemplo01\\Views\\Home\\Numbers.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T00:26:53.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Isaias.cshtml",
+              "DocumentMoniker": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Exemplo01\\Exemplo01\\Views\\Home\\Isaias.cshtml",
+              "RelativeDocumentMoniker": "Exemplo01\\Views\\Home\\Isaias.cshtml",
+              "ToolTip": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Exemplo01\\Exemplo01\\Views\\Home\\Isaias.cshtml",
+              "RelativeToolTip": "Exemplo01\\Views\\Home\\Isaias.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-23T23:24:26.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Variables.cshtml",
+              "DocumentMoniker": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Exemplo01\\Exemplo01\\Views\\Home\\Variables.cshtml",
+              "RelativeDocumentMoniker": "Exemplo01\\Views\\Home\\Variables.cshtml",
+              "ToolTip": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Exemplo01\\Exemplo01\\Views\\Home\\Variables.cshtml",
+              "RelativeToolTip": "Exemplo01\\Views\\Home\\Variables.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-23T23:11:57.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Exemplo01\\Exemplo01\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Exemplo01\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Exemplo01\\Exemplo01\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Exemplo01\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAUwF0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T22:35:37.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

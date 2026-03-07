@@ -1,0 +1,34 @@
+@model Dictionary<string, double>
+
+<h2 class="text-center fst-italic fw-bold">Relatório de Notas</h2>
+
+<div class="row">
+    <div class="col-6">
+        <p><strong>Média da turma:</strong> @ViewBag.Media</p>
+        <p><strong>Maior nota:</strong> @ViewBag.MaiorNota</p>
+        <p><strong>Menor nota:</strong> @ViewBag.MenorNota</p>
+    </div>
+
+    <div class="col-6 text-end">
+        <p><strong>Aprovados:</strong> @ViewBag.Aprovados</p>
+        <p><strong>Recuperação:</strong> @ViewBag.Recuperacao</p>
+        <p><strong>Reprovados:</strong> @ViewBag.Reprovados</p>
+    </div>
+</div>
+
+<hr />
+
+<table class="table table-striped table-bordered border-dark">
+    <tr>
+        <th>Aluno</th>
+        <th>Nota</th>
+    </tr>
+
+    @foreach (var aluno in Model)
+    {
+        <tr>
+            <td>@aluno.Key</td>
+            <td>@aluno.Value</td>
+        </tr>
+    }
+</table>
